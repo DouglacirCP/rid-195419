@@ -1,0 +1,14 @@
+[2025-09-25T14:01:46.745+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: pipeline_dados_etl.extrair_dados manual__2025-09-25T14:01:35.397355+00:00 [queued]>
+[2025-09-25T14:01:46.763+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: pipeline_dados_etl.extrair_dados manual__2025-09-25T14:01:35.397355+00:00 [queued]>
+[2025-09-25T14:01:46.764+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 1
+[2025-09-25T14:01:46.814+0000] {taskinstance.py:2191} INFO - Executing <Task(PythonOperator): extrair_dados> on 2025-09-25 14:01:35.397355+00:00
+[2025-09-25T14:01:46.828+0000] {standard_task_runner.py:60} INFO - Started process 163 to run task
+[2025-09-25T14:01:46.833+0000] {standard_task_runner.py:87} INFO - Running: ['airflow', 'tasks', 'run', 'pipeline_dados_etl', 'extrair_dados', 'manual__2025-09-25T14:01:35.397355+00:00', '--job-id', '3', '--raw', '--subdir', 'DAGS_FOLDER/hello_dag.py', '--cfg-path', '/tmp/tmpi08y5wm0']
+[2025-09-25T14:01:46.835+0000] {standard_task_runner.py:88} INFO - Job 3: Subtask extrair_dados
+[2025-09-25T14:01:46.959+0000] {task_command.py:423} INFO - Running <TaskInstance: pipeline_dados_etl.extrair_dados manual__2025-09-25T14:01:35.397355+00:00 [running]> on host f37ba3eed5a9
+[2025-09-25T14:01:47.699+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='pipeline_dados_etl' AIRFLOW_CTX_TASK_ID='extrair_dados' AIRFLOW_CTX_EXECUTION_DATE='2025-09-25T14:01:35.397355+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-09-25T14:01:35.397355+00:00'
+[2025-09-25T14:01:47.701+0000] {logging_mixin.py:188} INFO - 🔄 Extraindo dados...
+[2025-09-25T14:01:47.702+0000] {python.py:201} INFO - Done. Returned value was: None
+[2025-09-25T14:01:47.751+0000] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=pipeline_dados_etl, task_id=extrair_dados, execution_date=20250925T140135, start_date=20250925T140146, end_date=20250925T140147
+[2025-09-25T14:01:47.859+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2025-09-25T14:01:47.920+0000] {taskinstance.py:3280} INFO - 1 downstream tasks scheduled from follow-on schedule check
